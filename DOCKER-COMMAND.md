@@ -11,3 +11,4 @@
 * docker ps -q // give conatiner id
 * connet container to terminal
 * docker exec -it containername /bin/sh
+* docker rm $(Docker ps -a -q) 
